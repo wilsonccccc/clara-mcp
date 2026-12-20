@@ -1,5 +1,7 @@
 # Clara MCP Plugins
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nops-io-clara-mcp-ddbfebc5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nops-io-clara-mcp-ddbfebc5)
+
 Install packages and setup guides for connecting Clara to Claude, Cursor, and other AI clients.
 
 ## Supported clients
